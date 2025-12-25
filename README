@@ -1,0 +1,237 @@
+Hotel Reservation System
+
+A comprehensive Java-based hotel management application for booking and managing hotel reservations, developed as part of the CodeAlpha Java Programming Internship (December 2025).
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)
+
+ Table of Contents
+- [About](#about)
+- [Features](#features)
+- [Room Categories](#room-categories)
+- [Technologies Used](#technologies-used)
+- [Installation](#installation)
+- [Usage](#usage)
+- [System Workflow](#system-workflow)
+- [Project Structure](#project-structure)
+- [Screenshots](#screenshots)
+- [Developer](#developer)
+
+ About
+
+The Hotel Reservation System is a console-based application that simulates a real-world hotel booking platform. It allows customers to search for available rooms, make reservations, process payments, and manage bookings efficiently. The system demonstrates Object-Oriented Programming principles and effective data management using Java.
+
+ Features
+
+- 🔍 **Search Available Rooms** - Browse all available rooms or filter by category
+- 📊 Room Categories - Three room types with different pricing
+- 📅 Make Reservations- Book rooms with check-in/check-out dates
+- 💳 Payment Processing - Simulate payment transactions
+- 📄 View Booking Details - Display complete reservation information
+- ❌ Cancel Reservations - Cancel bookings and free up rooms
+- 📈 Hotel Statistics- View occupancy and availability data
+- 🧮 Automatic Cost Calculation - Calculate total cost based on nights stayed
+- ✅ Input Validation- Robust error handling for dates and user inputs
+- 🎨 Interactive Menu- User-friendly console interface
+
+Room Categories
+
+| Room Type | Price per Night | Number of Rooms | Room Numbers |
+|-----------|----------------|-----------------|--------------|
+| Standard  | $100           | 5               | 101-105      |
+| Deluxe    | $150           | 5               | 201-205      |
+| Suite     | $250           | 3               | 301-303      |
+
+Total Rooms:13
+
+Technologies Used
+
+- Language:Java
+- Concepts:Object-Oriented Programming (OOP)
+- Collections: ArrayList
+- Date/Time:LocalDate, DateTimeFormatter
+- Input/Output:Scanner, System.out
+- IDE: Eclipse
+- Version Control:Git & GitHub
+
+Installation
+
+Prerequisites
+- Java Development Kit (JDK) 8 or higher
+- Eclipse IDE (or any Java IDE)
+- Git
+
+Steps
+
+1. Clone the repository**
+   bash
+   git clone https://github.com/yourusername/CodeAlpha_HotelReservationSystem.git
+   cd CodeAlpha_HotelReservationSystem
+   
+
+2. Import into Eclipse**
+   - Open Eclipse
+   - File → Import → Existing Projects into Workspace
+   - Select the cloned repository folder
+   - Click Finish
+
+3. Run the application
+   - Navigate to `HotelReservationSystem.java`
+   - Right-click → Run As → Java Application
+ Usage
+
+Main Menu Options
+
+
+╔════════════════════════════════════════╗
+║           MAIN MENU                    ║
+╠════════════════════════════════════════╣
+║ 1. View Available Rooms                ║
+║ 2. View Rooms by Category              ║
+║ 3. Make a Reservation                  ║
+║ 4. View Reservation Details            ║
+║ 5. Cancel Reservation                  ║
+║ 6. Process Payment                     ║
+║ 7. View All Reservations               ║
+║ 8. Hotel Statistics                    ║
+║ 9. Exit                                ║
+╚════════════════════════════════════════╝
+
+
+Example Workflow
+
+1. Making a Reservation
+
+Enter Customer Name: Mankata
+Enter Customer Email: john@email.com
+Enter Customer Phone: +1234567890
+Enter Room Number: 201
+Enter Check-in Date (yyyy-MM-dd): 2025-12-25
+Enter Check-out Date (yyyy-MM-dd): 2025-12-28
+
+
+#2. Viewing Reservation
+
+========== RESERVATION DETAILS ==========
+Reservation ID: RES1000
+Customer: John Doe
+Room: 201 (Deluxe)
+Check-in: 2025-12-25
+Check-out: 2025-12-28
+Number of nights: 3
+Total Cost: $450.0
+Payment Status: Pending
+=========================================
+
+
+3. Processing Payment
+
+Confirm payment of $450.0? (yes/no): yes
+Payment of $450.0 processed successfully!
+✓ Booking confirmed! Enjoy your stay!
+
+
+System Workflow
+
+1. Customer Registration: Enter personal details
+2. Room Search** → Browse available rooms by type
+3. Reservation Creation: Select room and dates
+4. Cost Calculation: System calculates total automatically
+5. Payment Processing: Confirm and complete payment
+6. Booking Confirmation: Receive reservation ID
+7. Optional: View, modify, or cancel booking
+
+Project Structure
+
+CodeAlpha_HotelReservationSystem/
+│
+├── src/
+│   └── codeAlpha_HotelReservationSystem/
+│       ├── Room.java                    # Room entity class
+│       ├── Customer.java                # Customer entity class
+│       ├── Reservation.java             # Reservation entity class
+│       ├── Hotel.java                   # Hotel management logic
+│       └── HotelReservationSystem.java  # Main application
+│
+├── README.md                            # Project documentation
+└── .gitignore                           # Git ignore file
+
+
+Screenshots
+
+Welcome Screen
+
+╔════════════════════════════════════════╗
+║                                        ║
+║   HOTEL RESERVATION SYSTEM             ║
+║   CodeAlpha Grand Hotel                ║
+║                                        ║
+╚════════════════════════════════════════╝
+   Welcome to our booking system! 🏨
+ Available Rooms Display
+
+========== AVAILABLE ROOMS ==========
+Room 101 | Standard | $100.0/night | Available
+Room 102 | Standard | $100.0/night | Available
+Room 201 | Deluxe | $150.0/night | Available
+Room 301 | Suite | $250.0/night | Available
+=====================================
+
+Hotel Statistics
+
+========== HOTEL STATISTICS ==========
+Hotel Name: CodeAlpha Grand Hotel
+Total Rooms: 13
+Available Rooms: 10
+Occupied Rooms: 3
+
+
+
+Key Learning Outcomes
+
+- Implemented Object-Oriented Programming (OOP) concepts
+- Designed and managed multiple interrelated classes
+- Used Java Collections (ArrayList) for data management
+- Handled date/time operations with LocalDate
+- Implemented input validation and error handling
+- Created a user-friendly console interface
+- Applied software design patterns
+
+Contributing
+
+This is an internship project, but suggestions and feedback are welcome!
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/NewFeature`)
+3. Commit your changes (`git commit -m 'Add NewFeature'`)
+4. Push to the branch (`git push origin feature/NewFeature`)
+5. Open a Pull Request
+
+ Future Enhancements
+
+- Add database integration for persistent storage
+- Implement GUI using JavaFX or Swing
+- Add user authentication system
+- Include loyalty program features
+- Generate PDF invoices
+- Add email confirmation system
+- Implement room service ordering
+
+ Developer
+
+Bismark Mankata 
+Student ID: CA/DE1/1590  
+CodeAlpha Java Programming Internship  
+Duration: December 1 - 30, 2025
+
+Contact
+
+For questions or feedback, please reach out through GitHub issues.
+
+📄 License
+
+This project is part of an educational internship program at CodeAlpha.
+
+If you found this project helpful, please give it a star!** ⭐
+
+Developed with ☕ and Java at CodeAlpha*
